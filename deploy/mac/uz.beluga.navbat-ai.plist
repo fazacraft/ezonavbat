@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Fine-tuned parser (Qwen3-8B + LoRA v7) for navbat-bot: mlx_lm.server on 127.0.0.1:8085.
+     Install:  cp deploy/mac/uz.beluga.navbat-ai.plist ~/Library/LaunchAgents/ &&
+               launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/uz.beluga.navbat-ai.plist
+     Remove:   launchctl bootout gui/$(id -u)/uz.beluga.navbat-ai -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>uz.beluga.navbat-ai</string>
+  <key>ProgramArguments</key>
+  <array><string>/bin/sh</string><string>/Users/phazliddinphozilov/personal_project/qwen3-duty-ai/scripts/serve.sh</string></array>
+  <key>WorkingDirectory</key><string>/Users/phazliddinphozilov/personal_project/qwen3-duty-ai</string>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>ThrottleInterval</key><integer>30</integer>
+  <key>StandardOutPath</key><string>/Users/phazliddinphozilov/personal_project/qwen3-duty-ai/output/serve.log</string>
+  <key>StandardErrorPath</key><string>/Users/phazliddinphozilov/personal_project/qwen3-duty-ai/output/serve.log</string>
+</dict>
+</plist>

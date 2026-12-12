@@ -7,6 +7,9 @@
   "scripts": {
     "deploy": "tgcloud push",
     "status": "tgcloud status",
-    "run": "tgcloud run"
-  }
+    "run": "tgcloud run",
+    "test": "node --test test/schedule.test.mjs && node --no-deprecation --import ./test/mock/loader.mjs --test test/flow.test.mjs test/chat.test.mjs test/agent.test.mjs",
+    "local": "node --no-deprecation --env-file=.env --import ./local/loader.mjs local/run.mjs"
+  },
+  "type": "module"
 }

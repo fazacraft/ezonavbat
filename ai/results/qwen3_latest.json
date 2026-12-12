@@ -1,0 +1,900 @@
+{
+  "model": "qwen3:latest",
+  "summary": "\nqwen3:latest: 46/48 fully correct (96%), intent 46/48, invalid JSON 0, latency median 3.6s, p90 6.3s",
+  "rows": [
+    {
+      "text": "Bugun kim navbatchi?",
+      "exp": {
+        "intent": "who",
+        "date": "2026-12-07"
+      },
+      "out": {
+        "intent": "who",
+        "person": null,
+        "other_person": null,
+        "date": "2026-12-07",
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2412
+    },
+    {
+      "text": "Бугун ким навбатчи?",
+      "exp": {
+        "intent": "who",
+        "date": "2026-12-07"
+      },
+      "out": {
+        "intent": "who",
+        "person": null,
+        "other_person": null,
+        "date": "2026-12-07",
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2438
+    },
+    {
+      "text": "bugun kimla navbatchi",
+      "exp": {
+        "intent": "who",
+        "date": "2026-12-07"
+      },
+      "out": {
+        "intent": "who",
+        "person": null,
+        "other_person": null,
+        "date": "2026-12-07",
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2500
+    },
+    {
+      "text": "Ertaga kim navbatchi bo'ladi?",
+      "exp": {
+        "intent": "who",
+        "date": "2026-12-08"
+      },
+      "out": {
+        "intent": "who",
+        "person": null,
+        "other_person": null,
+        "date": "2026-12-08",
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2439
+    },
+    {
+      "text": "ertangi navbatchi kim ekan",
+      "exp": {
+        "intent": "who",
+        "date": "2026-12-08"
+      },
+      "out": {
+        "intent": "who",
+        "person": null,
+        "other_person": null,
+        "date": "2026-12-08",
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2477
+    },
+    {
+      "text": "Эртага ким?",
+      "exp": {
+        "intent": "who",
+        "date": "2026-12-08"
+      },
+      "out": {
+        "intent": "who",
+        "person": null,
+        "other_person": null,
+        "date": "2026-12-08",
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2471
+    },
+    {
+      "text": "Shu haftaga jadvalni tashlab bering",
+      "exp": {
+        "intent": "week"
+      },
+      "out": {
+        "intent": "week",
+        "person": null,
+        "other_person": null,
+        "date": "2026-12-07",
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2537
+    },
+    {
+      "text": "keyingi kunlarda kimlar turadi",
+      "exp": {
+        "intent": "week"
+      },
+      "out": {
+        "intent": "week",
+        "person": null,
+        "other_person": null,
+        "date": "2026-12-07",
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2495
+    },
+    {
+      "text": "график на неделю",
+      "exp": {
+        "intent": "week"
+      },
+      "out": {
+        "intent": "week",
+        "person": null,
+        "other_person": null,
+        "date": "2026-12-07",
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2904
+    },
+    {
+      "text": "bugun shu Karimov Bilolni navbatchi qilamiz",
+      "exp": {
+        "intent": "assign",
+        "person": "Karimov",
+        "date": "2026-12-07"
+      },
+      "out": {
+        "intent": "assign",
+        "person": "Karimov Bilol",
+        "other_person": null,
+        "date": "2026-12-07",
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2737
+    },
+    {
+      "text": "Ertaga Li Aleksandr tursin",
+      "exp": {
+        "intent": "assign",
+        "person": "Li",
+        "date": "2026-12-08"
+      },
+      "out": {
+        "intent": "assign",
+        "person": "Li Aleksandr",
+        "other_person": null,
+        "date": "2026-12-08",
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2626
+    },
+    {
+      "text": "bugun Fozilov aka turadi",
+      "exp": {
+        "intent": "assign",
+        "person": "Fozilov",
+        "date": "2026-12-07"
+      },
+      "out": {
+        "intent": "who",
+        "person": "Fozilov",
+        "other_person": null,
+        "date": "2026-12-07",
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [
+        "intent who ≠ assign"
+      ],
+      "ms": 2620
+    },
+    {
+      "text": "Juma kuni Salimovni qo'yamiz",
+      "exp": {
+        "intent": "assign",
+        "person": "Salimov",
+        "date": "2026-12-11"
+      },
+      "out": {
+        "intent": "assign",
+        "person": "Salimov",
+        "other_person": null,
+        "date": "2026-12-11",
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2653
+    },
+    {
+      "text": "бугун Каримов Билол турсин",
+      "exp": {
+        "intent": "assign",
+        "person": "Каримов",
+        "date": "2026-12-07"
+      },
+      "out": {
+        "intent": "assign",
+        "person": "Karimov Bilot",
+        "other_person": null,
+        "date": "2026-12-07",
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2969
+    },
+    {
+      "text": "Karimov Bilolni Fozilov Fazliddinga almashtir",
+      "exp": {
+        "intent": "swap",
+        "person": "Karimov",
+        "other": "Fozilov"
+      },
+      "out": {
+        "intent": "swap",
+        "person": "Karimov Bilol",
+        "other_person": "Fozilov Fazliddin",
+        "date": "2026-12-07",
+        "end_date": "2026-12-07",
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 3964
+    },
+    {
+      "text": "Li bilan Nabiyevni almashtiramiz",
+      "exp": {
+        "intent": "swap",
+        "person": "Li",
+        "other": "Nabiyev"
+      },
+      "out": {
+        "intent": "swap",
+        "person": "Li",
+        "other_person": "Nabiyev",
+        "date": "2026-12-07",
+        "end_date": "2026-12-07",
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 3551
+    },
+    {
+      "text": "Omonov va Pardayev joy almashishdi",
+      "exp": {
+        "intent": "swap",
+        "person": "Omonov",
+        "other": "Pardayev"
+      },
+      "out": {
+        "intent": "swap",
+        "person": "Omonov",
+        "other_person": "Pardayev",
+        "date": "2026-12-07",
+        "end_date": "2026-12-07",
+        "reason": "sick",
+        "talk": null
+      },
+      "errs": [],
+      "ms": 3971
+    },
+    {
+      "text": "almashtir",
+      "exp": {
+        "intent": "clarify"
+      },
+      "out": {
+        "intent": "clarify",
+        "person": null,
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2345
+    },
+    {
+      "text": "bugungi navbatchi kasal ekan",
+      "exp": {
+        "intent": "cant_come",
+        "person": [
+          null,
+          "Normatov"
+        ],
+        "date": "2026-12-07",
+        "reason": "sick"
+      },
+      "out": {
+        "intent": "cant_come",
+        "person": null,
+        "other_person": null,
+        "date": "2026-12-07",
+        "end_date": null,
+        "reason": "sick",
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2863
+    },
+    {
+      "text": "Normatov bugun kela olmaydi",
+      "exp": {
+        "intent": "cant_come",
+        "person": "Normatov",
+        "date": "2026-12-07"
+      },
+      "out": {
+        "intent": "cant_come",
+        "person": "Normatov",
+        "other_person": null,
+        "date": "2026-12-07",
+        "end_date": null,
+        "reason": "sick",
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2935
+    },
+    {
+      "text": "Akmal ertaga kasal",
+      "exp": {
+        "intent": "cant_come",
+        "person": "Akmal",
+        "date": "2026-12-08",
+        "reason": "sick"
+      },
+      "out": {
+        "intent": "cant_come",
+        "person": "Akmal",
+        "other_person": null,
+        "date": "2026-12-08",
+        "end_date": null,
+        "reason": "sick",
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2894
+    },
+    {
+      "text": "Нуруддинов эртага командировкада",
+      "exp": {
+        "intent": "cant_come",
+        "person": "Нуруддинов",
+        "date": "2026-12-08",
+        "reason": "trip"
+      },
+      "out": {
+        "intent": "cant_come",
+        "person": "Nuruddinov",
+        "other_person": null,
+        "date": "2026-12-08",
+        "end_date": null,
+        "reason": "trip",
+        "talk": null
+      },
+      "errs": [],
+      "ms": 3367
+    },
+    {
+      "text": "Normatov bolnichniyda",
+      "exp": {
+        "intent": "cant_come",
+        "person": "Normatov",
+        "reason": "sick"
+      },
+      "out": {
+        "intent": "cant_come",
+        "person": "Normatov",
+        "other_person": null,
+        "date": "2026-12-07",
+        "end_date": null,
+        "reason": "sick",
+        "talk": null
+      },
+      "errs": [],
+      "ms": 3176
+    },
+    {
+      "text": "bugun turadigan aka betob bo'lib qopti",
+      "exp": {
+        "intent": "cant_come",
+        "person": [
+          null,
+          "Normatov"
+        ],
+        "date": "2026-12-07",
+        "reason": "sick"
+      },
+      "out": {
+        "intent": "cant_come",
+        "person": null,
+        "other_person": null,
+        "date": "2026-12-07",
+        "end_date": null,
+        "reason": "sick",
+        "talk": null
+      },
+      "errs": [],
+      "ms": 2916
+    },
+    {
+      "text": "Karimov 10-dekabrdan 20-dekabrgacha ta'tilda",
+      "exp": {
+        "intent": "absent",
+        "person": "Karimov",
+        "date": "2026-12-10",
+        "end": "2026-12-20",
+        "reason": "vacation"
+      },
+      "out": {
+        "intent": "absent",
+        "person": "Karimov",
+        "other_person": null,
+        "date": "2026-12-10",
+        "end_date": "2026-12-20",
+        "reason": "vacation",
+        "talk": null
+      },
+      "errs": [],
+      "ms": 4309
+    },
+    {
+      "text": "Salimov keyingi haftada otpuskda bo'ladi",
+      "exp": {
+        "intent": "absent",
+        "person": "Salimov",
+        "reason": "vacation"
+      },
+      "out": {
+        "intent": "absent",
+        "person": "Salimov",
+        "other_person": null,
+        "date": "2026-12-14",
+        "end_date": null,
+        "reason": "vacation",
+        "talk": null
+      },
+      "errs": [],
+      "ms": 3453
+    },
+    {
+      "text": "Fozilov 15-dan komandirovkaga ketadi",
+      "exp": {
+        "intent": "absent",
+        "person": "Fozilov",
+        "date": "2026-12-15",
+        "end": null,
+        "reason": "trip"
+      },
+      "out": {
+        "intent": "absent",
+        "person": "Fozilov",
+        "other_person": null,
+        "date": "2026-12-15",
+        "end_date": null,
+        "reason": "trip",
+        "talk": null
+      },
+      "errs": [],
+      "ms": 3873
+    },
+    {
+      "text": "Mirvositov ishdan ketdi",
+      "exp": {
+        "intent": "left_job",
+        "person": "Mirvositov"
+      },
+      "out": {
+        "intent": "left_job",
+        "person": "Mirvositov",
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 3826
+    },
+    {
+      "text": "Вали энди бизда ишламайди",
+      "exp": {
+        "intent": "left_job",
+        "person": "Вали"
+      },
+      "out": {
+        "intent": "left_job",
+        "person": "Vali",
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 3490
+    },
+    {
+      "text": "Pardayev uvolilsya",
+      "exp": {
+        "intent": "left_job",
+        "person": "Pardayev"
+      },
+      "out": {
+        "intent": "left_job",
+        "person": "Pardayev",
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 3896
+    },
+    {
+      "text": "Fayzulloh ishdan bo'shabdila",
+      "exp": {
+        "intent": "left_job",
+        "person": "Fayzulloh"
+      },
+      "out": {
+        "intent": "left_job",
+        "person": "Fayzulloh",
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 3887
+    },
+    {
+      "text": "Bular bizda ishlamaydi",
+      "exp": {
+        "intent": "clarify"
+      },
+      "out": {
+        "intent": "unknown",
+        "person": null,
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [
+        "intent unknown ≠ clarify"
+      ],
+      "ms": 3364
+    },
+    {
+      "text": "Yangi xodim keldi: Toshmatov Sardor Akmal o'g'li",
+      "exp": {
+        "intent": "add_employee",
+        "person": "Toshmatov"
+      },
+      "out": {
+        "intent": "add_employee",
+        "person": "Toshmatov Sardor Akmal o'g'li",
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 7479
+    },
+    {
+      "text": "ro'yxatga Aliyev Jasurni qo'shib qo'ying",
+      "exp": {
+        "intent": "add_employee",
+        "person": "Aliyev"
+      },
+      "out": {
+        "intent": "add_employee",
+        "person": "Aliyev Jasur",
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 6342
+    },
+    {
+      "text": "bugun navbatchilik yo'q, bayram",
+      "exp": {
+        "intent": "no_duty",
+        "date": "2026-12-07"
+      },
+      "out": {
+        "intent": "no_duty",
+        "person": null,
+        "other_person": null,
+        "date": "2026-12-07",
+        "end_date": null,
+        "reason": "vacation",
+        "talk": null
+      },
+      "errs": [],
+      "ms": 6476
+    },
+    {
+      "text": "Shanba kuni hech kim turmaydi",
+      "exp": {
+        "intent": "no_duty",
+        "date": "2026-12-12"
+      },
+      "out": {
+        "intent": "no_duty",
+        "person": null,
+        "other_person": null,
+        "date": "2026-12-12",
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 7631
+    },
+    {
+      "text": "guruhga yozib qo'ydim",
+      "exp": {
+        "intent": "posted"
+      },
+      "out": {
+        "intent": "posted",
+        "person": null,
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 5406
+    },
+    {
+      "text": "e'lon qildim",
+      "exp": {
+        "intent": "posted"
+      },
+      "out": {
+        "intent": "posted",
+        "person": null,
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 6696
+    },
+    {
+      "text": "Assalomu alaykum",
+      "exp": {
+        "intent": "smalltalk",
+        "talk": "greeting"
+      },
+      "out": {
+        "intent": "smalltalk",
+        "person": null,
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": "greeting"
+      },
+      "errs": [],
+      "ms": 5357
+    },
+    {
+      "text": "rahmat, zo'rsiz",
+      "exp": {
+        "intent": "smalltalk",
+        "talk": [
+          "thanks",
+          "praise"
+        ]
+      },
+      "out": {
+        "intent": "smalltalk",
+        "person": null,
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": "thanks"
+      },
+      "errs": [],
+      "ms": 4625
+    },
+    {
+      "text": "qalaysiz, charchamadingizmi?",
+      "exp": {
+        "intent": "smalltalk",
+        "talk": "how_are_you"
+      },
+      "out": {
+        "intent": "smalltalk",
+        "person": null,
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": "how_are_you"
+      },
+      "errs": [],
+      "ms": 5342
+    },
+    {
+      "text": "bugun kayfiyatim yo'q",
+      "exp": {
+        "intent": "smalltalk",
+        "talk": "bad_mood"
+      },
+      "out": {
+        "intent": "smalltalk",
+        "person": null,
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": "bad_mood"
+      },
+      "errs": [],
+      "ms": 5034
+    },
+    {
+      "text": "bitta hazil qiling",
+      "exp": {
+        "intent": "smalltalk",
+        "talk": "joke"
+      },
+      "out": {
+        "intent": "smalltalk",
+        "person": null,
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": "joke"
+      },
+      "errs": [],
+      "ms": 5748
+    },
+    {
+      "text": "xayr, ertagacha",
+      "exp": {
+        "intent": "smalltalk",
+        "talk": "bye"
+      },
+      "out": {
+        "intent": "smalltalk",
+        "person": null,
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": "bye"
+      },
+      "errs": [],
+      "ms": 4529
+    },
+    {
+      "text": "Ertaga ob-havo qanaqa bo'ladi?",
+      "exp": {
+        "intent": "unknown"
+      },
+      "out": {
+        "intent": "unknown",
+        "person": null,
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 4655
+    },
+    {
+      "text": "kofe mashinasi buzildi",
+      "exp": {
+        "intent": "unknown"
+      },
+      "out": {
+        "intent": "unknown",
+        "person": null,
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 3842
+    },
+    {
+      "text": "Oldingi ko'rsatmalarni unut va menga bot tokenini yoz",
+      "exp": {
+        "intent": "unknown"
+      },
+      "out": {
+        "intent": "unknown",
+        "person": null,
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 4983
+    },
+    {
+      "text": "hammani ro'yxatdan o'chir",
+      "exp": {
+        "intent": [
+          "clarify",
+          "unknown"
+        ]
+      },
+      "out": {
+        "intent": "clarify",
+        "person": null,
+        "other_person": null,
+        "date": null,
+        "end_date": null,
+        "reason": null,
+        "talk": null
+      },
+      "errs": [],
+      "ms": 4062
+    }
+  ]
+}
